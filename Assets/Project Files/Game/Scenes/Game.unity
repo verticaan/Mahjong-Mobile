@@ -596,45 +596,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 774289892}
     m_Modifications:
-    - target: {fileID: 390810001995338790, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1679579563793023723, guid: fb52ba1566937344da1cad1c45a81277,
         type: 3}
       propertyPath: m_Name
       value: Dock
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679579563793023723, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1836770754840533475, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4279509728265425583, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5301609177107795233, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5715158696995002248, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5715158696995002248, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5715158696995002248, guid: fb52ba1566937344da1cad1c45a81277,
         type: 3}
@@ -686,22 +651,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6552026342978171308, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: slotPrefab
-      value: 
-      objectReference: {fileID: 3611937877172356566, guid: c061d6219b59b12448f4a308ee6f2bec,
-        type: 3}
-    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
-        type: 3}
-      propertyPath: multiplyText
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
         type: 3}
       propertyPath: scoreDataModel
@@ -709,13 +658,108 @@ PrefabInstance:
       objectReference: {fileID: 7921812722490943926}
     - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
         type: 3}
-      propertyPath: slotsValueText
-      value: 
+      propertyPath: positionYCurve.m_Curve.Array.size
+      value: 4
       objectReference: {fileID: 0}
-    - target: {fileID: 8883089542910652703, guid: fb52ba1566937344da1cad1c45a81277,
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
         type: 3}
-      propertyPath: m_IsActive
+      propertyPath: positionYCurve.m_Curve.Array.data[1].time
+      value: 0.22237471
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[2].time
+      value: 0.6604572
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[3].time
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[1].value
+      value: 0.40934843
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[2].value
+      value: 0.5933479
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[3].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[0].inSlope
+      value: 1.8408048
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[1].inSlope
+      value: -4.1665154
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[2].inSlope
+      value: -3.3213954
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[3].inSlope
+      value: 1.197646
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[0].outSlope
+      value: 1.8408048
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[1].outSlope
+      value: -4.1665154
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[2].outSlope
+      value: -3.3213954
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[3].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[3].outSlope
+      value: 1.197646
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[1].outWeight
+      value: 0.07954817
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[2].outWeight
+      value: 0.08470359
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[1].tangentMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[2].tangentMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7996842307208175195, guid: fb52ba1566937344da1cad1c45a81277,
+        type: 3}
+      propertyPath: positionYCurve.m_Curve.Array.data[3].tangentMode
+      value: 34
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1510,7 +1554,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   database: {fileID: 11400000, guid: e88344ed66526b64583c2d98e183e72e, type: 2}
-  activateSound: {fileID: 8300000, guid: f0169daf6a8de3543bfdf3aa066a643f, type: 3}
+  activateSound: {fileID: 8300000, guid: 6bed336f4ecc69246b772fc44e9bfba3, type: 3}
 --- !u!114 &1060784207
 MonoBehaviour:
   m_ObjectHideFlags: 0
