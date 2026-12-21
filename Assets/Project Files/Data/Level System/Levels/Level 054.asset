@@ -314,7 +314,7 @@ MonoBehaviour:
   useInRandomizer: 1
   elementsPerLevel: 12
   coinsReward: 20
-  editorNote: ' sets: 25,effects: crate'
+  editorNote: ' sets: 25'
   nonDefaultStartingSlots:
     enabled: 0
     value: 0

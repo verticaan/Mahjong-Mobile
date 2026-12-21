@@ -191,3 +191,6 @@ MonoBehaviour:
     value: 1000
     list: []
     ensureNonNullListResult: 0
+  playlistOverride:
+    enabled: 0
+    value: 0

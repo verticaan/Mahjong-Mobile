@@ -13,6 +13,7 @@ namespace Watermelon
     {
         private static GameController gameController;
 
+
         [DrawReference]
         [SerializeField] GameData data;
 
@@ -28,6 +29,7 @@ namespace Watermelon
         private static PUController powerUpController;
         private static TutorialController tutorialController;
 
+        public static GameController Instance => gameController;
         public static GameData Data => gameController.data;
 
         private static bool isGameActive;
